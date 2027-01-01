@@ -9,7 +9,7 @@
   },
   "devDependencies": {
     "esbuild": "^0.28.2",
-    "three": "0.187.0",
+    "three": "0.188.0",
     "@gltf-transform/core": "^4.0.0",
     "fbx2gltf": "^0.9.7"
   }
